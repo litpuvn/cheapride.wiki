@@ -1,10 +1,15 @@
 
 
-Base URL - http://localhost:8080/cheapRide (This will point to actual server which will be updated later)
+**Base URL** - http://localhost:8080/cheapRide (This will point to actual server which will be updated later)
 
-Endpoints
+***
 
-1.  POST - /register 
+**Endpoints**
+***
+
+
+1.  POST - /register
+
 request body - {
                  "username" : "smith",
                  "password" :"smith123"
@@ -25,6 +30,8 @@ Status Code - 400 Bad Request
 "message": "alreadyRegistered",
 "token": null
 }
+
+***
 
 2. POST - /login
 request body - 
