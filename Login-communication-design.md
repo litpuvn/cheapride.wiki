@@ -17,14 +17,14 @@ request body -<br> {
 
 response -<br>
 
-Registered <br>
+
 Status Code - 201 Created<br>
 {
 "message": "You are authorized to access",
 "token": "d769d518-8fc9-401d-8915-60689aea9534"
 }
 
-User already exist<br>
+
 Status Code - 400 Bad Request<br>
 {
 "message": "alreadyRegistered",
