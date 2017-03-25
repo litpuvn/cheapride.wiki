@@ -8,7 +8,7 @@
 ***
 
 
-1.  POST - /register
+<b> POST - /register</b>
 
 request body -<br> {
                  "username" : "smith",
@@ -33,7 +33,7 @@ Status Code - 400 Bad Request<br>
 
 ***
 
-2. POST - /login<br>
+<b>POST - /login</b><br>
 request body - <br>
 {
 "username" : "smith",
