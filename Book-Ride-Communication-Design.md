@@ -18,5 +18,5 @@ response -<br>
 
 Status Code - 201 Created<br>
 
-{"status":"2759933460755541041","rideId":"accepted","car":{"color":"Blue","make":"Toyota","imageUrl":"https://public-api.lyft.com/static/images/prius_blue.png","year":"2014","license_plate_state":"CA","license_plate":"AAAAAAA","model":"Prius"},"driver":{"phone_number":"+15005552861","rating":"5.0","firstName":"Jayme","imageUrl":"https://public-api.lyft.com/static/images/user.png"}}
+{"status":"2759933460755541041","rideId":"accepted","car":{"color":"Blue","make":"Toyota","imageUrl":"https://public-api.lyft.com/static/images/prius_blue.png", "year":"2014","license_plate_state":"CA","license_plate":"AAAAAAA","model":"Prius"},"driver":{"phone_number":"+15005552861","rating":"5.0","firstName":"Jayme","imageUrl":"https://public-api.lyft.com/static/images/user.png" }}
 
