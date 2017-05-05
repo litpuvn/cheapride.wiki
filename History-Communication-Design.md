@@ -105,7 +105,7 @@ name of the user
 </tr>
 <tr>
 <td>
-fromDate
+from
 </td>
 <td>
 the date from which the history is to be viewed by the user
@@ -113,7 +113,7 @@ the date from which the history is to be viewed by the user
 </tr>
 <tr>
 <td>
-toDate
+to
 </td>
 <td>
 the date till which the history is to be viewed by the user
