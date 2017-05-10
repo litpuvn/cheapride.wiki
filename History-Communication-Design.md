@@ -12,7 +12,7 @@
 
 request body -<br> {
                  "username" : "smith",
-                 "date" : "09/09/2017",
+                 "date" : "2016-06-2T18:25:43.511Z",
                  "pickup" : "Broadway Avenue",
                  "destination" : "University Avenue",
                  "fee" : "10",
@@ -73,7 +73,7 @@ Status Code - 201 Created
 <br>
 
 {
-  "date" : "09/10/2017",
+  "date" : "2016-06-2T18:25:43.511Z",
   "provider" : "lyft",
   "pickup": "avenue",
   "destination" : "court",
@@ -144,7 +144,7 @@ Status Code - 201 Created
 <br>
 
 {
-  "date" : "09/10/2017",
+  "date" : "2016-06-2T18:25:43.511Z",
   "provider" : "lyft",
   "pickup": "avenue",
   "destination" : "court",
@@ -207,7 +207,7 @@ Status Code - 201 Created
 <br>
 
 {
-  "date" : "09/10/2017",
+  "date" : "2016-06-2T18:25:43.511Z",
   "provider" : "lyft",
   "pickup": "avenue",
   "destination" : "court",
