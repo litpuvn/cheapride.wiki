@@ -24,7 +24,7 @@ response -<br>
 
 Status Code - 201 Created<br>
 {
-("date":"09/09/2017","pickup":"Broadway Avenue","destination":"University Avenue","fee":"10","provider":"lyft","username":"smith")
+("date":"2016-06-2T18:25:43.511Z","pickup":"Broadway Avenue","destination":"University Avenue","fee":"10","provider":"lyft","username":"smith")
 }
 
 
